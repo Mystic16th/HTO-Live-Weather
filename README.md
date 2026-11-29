@@ -1,4 +1,3 @@
-![HTO Live Weather](HTO_Live_Weather_promo.png)
 
 # HTO Live Weather
 
